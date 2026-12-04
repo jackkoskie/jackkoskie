@@ -6,7 +6,7 @@
 <!-- Socials -->
 <p align="center"><img alt="GitHub followers" src="https://img.shields.io/github/followers/jackkoskie?label=GitHub&style=social"></p>
 
-<h3 align="center"><blockquote>Better late than never.<br>- Spencer Johnson</blockquote></h3>
+<h3 align="center"><blockquote>Having an open mind is one of the most important qualities we can possess. Once our minds close, we stop evolving.<br>- Yanni</blockquote></h3>
 <h5 align="center">Inspirational quotes provided by <a href="https://zenquotes.io/" target="_blank">ZenQuotes API</a></h5>
 
 <br>
