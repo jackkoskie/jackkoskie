@@ -6,7 +6,7 @@
 <!-- Socials -->
 <p align="center"><img alt="GitHub followers" src="https://img.shields.io/github/followers/jackkoskie?label=GitHub&style=social"></p>
 
-<h3 align="center"><blockquote>A clear conscience is the sure sign of a bad memory.<br>- Mark Twain</blockquote></h3>
+<h3 align="center"><blockquote>Sometimes your joy is the source of your smile, but sometimes your smile can be the source of your joy.<br>- Thich Nhat Hanh</blockquote></h3>
 <h5 align="center">Inspirational quotes provided by <a href="https://zenquotes.io/" target="_blank">ZenQuotes API</a></h5>
 
 <br>
