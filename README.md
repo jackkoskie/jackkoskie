@@ -6,7 +6,7 @@
 <!-- Socials -->
 <p align="center"><img alt="GitHub followers" src="https://img.shields.io/github/followers/jackkoskie?label=GitHub&style=social"></p>
 
-<h3 align="center"><blockquote>Your chances of success in any undertaking can always be measured by your belief in yourself.<br>- Robert Collier</blockquote></h3>
+<h3 align="center"><blockquote>When you are tempted to give up, your breakthrough is probably just around the corner.<br>- Joyce Meyer</blockquote></h3>
 <h5 align="center">Inspirational quotes provided by <a href="https://zenquotes.io/" target="_blank">ZenQuotes API</a></h5>
 
 <br>
