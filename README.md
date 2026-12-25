@@ -6,7 +6,7 @@
 <!-- Socials -->
 <p align="center"><img alt="GitHub followers" src="https://img.shields.io/github/followers/jackkoskie?label=GitHub&style=social"></p>
 
-<h3 align="center"><blockquote>Men are disturbed not by things, but by the view which they take of them.<br>- Epictetus</blockquote></h3>
+<h3 align="center"><blockquote>There are dark shadows on the earth, but its lights are stronger in the contrast.<br>- Charles Dickens</blockquote></h3>
 <h5 align="center">Inspirational quotes provided by <a href="https://zenquotes.io/" target="_blank">ZenQuotes API</a></h5>
 
 <br>
